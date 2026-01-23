@@ -17,3 +17,123 @@ img {
 }
 
 /* Add your styles below */
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+img {
+  display: block;
+}
+
+header {
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  border-bottom: 1px solid lightgray;
+}
+
+.logo {
+  width: 100px;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: lightgrey;
+  text-decoration: none;
+  font-size: 0.9rem;
+  margin-right: 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.profile-pic {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+.page-stats {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: left;
+  gap: 15px;
+  margin-bottom: 10px;
+  margin-left: 35px;
+  font-size: 1rem;
+
+}
+
+h1 {
+  padding: 40px;
+}
+
+.instagram-bio {
+  line-height: 1.5;
+  padding: 40px;
+  max-width: 500px;
+}
+
+.main-content {
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.posts-grid {
+  flex: 1;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr;
+}
+
+.post {
+  padding: 20px;
+  gap: 20px;
+}
+
+figcaption {
+  margin-top: 5px;
+}
+
+@media (min-width: 768px) {
+
+  .profile-section {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .page-stats {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .posts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .posts-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
